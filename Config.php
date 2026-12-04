@@ -38,6 +38,8 @@ class Config {
       '.tugboat',
       'tests',
       'modules/photoswipe_dynamic_caption/tests',
+      'modules/photoswipe_svg_image/tests',
+      'modules/photoswipe_svg_image_field/tests',
     ],
     'drupal/statistics' => ['tests'],
     'drupal/time_field' => ['tests'],
